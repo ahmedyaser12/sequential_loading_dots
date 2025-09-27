@@ -95,7 +95,7 @@ class _SequentialLoadingDotsState extends State<SequentialLoadingDots>
   /// Determine which dot is "currently active" (growing)
   int get _activeDotIndex {
     final progress = _controller.value;
-    for (int i = 2; i >= 0; i--) {
+    for (int i = 3; i >= 0; i--) {
       final start = i * intervalGap;
       final end = start + 0.6;
       if (progress >= start && progress < end) {
