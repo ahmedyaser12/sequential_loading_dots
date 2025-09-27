@@ -4,9 +4,7 @@ A beautiful Flutter loading animation featuring sequential dots that scale and f
 
 ## ✨ Demo
 
-![Sequential Loading Dots Demo](assets/demo.gif)
-
-*Add your GIF file to the `assets/` folder and update the path above*
+![ScreenRecording2025-09-19at9 59 54AM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/19be0d98-cdb7-4c8a-af59-cc7af38d482e)
 
 ## 🚀 Features
 
